@@ -1,0 +1,6 @@
+Metadata-Version: 2.4
+Name: plato-adapter-store
+Version: 0.1.0
+Summary: LoRA adapter versioning — register, deploy, track per-room adapters
+License: MIT
+Requires-Python: >=3.8
